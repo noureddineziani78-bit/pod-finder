@@ -1,0 +1,8 @@
+{
+  "name": "Redbubble & TeePublic Trend Finder AI",
+  "description": "Real-time niche research, 5-factor commercial opportunity score, sub-niche angle finder, trademark safety scanner, and optimized uploader forms for Redbubble and TeePublic sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
